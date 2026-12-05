@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @medobaja
+/src/backend/database.py      @medobaja
+/src/backend/routers/auth.py  @medobaja
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @medobaja
